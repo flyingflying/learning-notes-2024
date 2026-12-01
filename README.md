@@ -22,3 +22,4 @@
 | 13 | SQL 系列 (二) XML 和 JSON 数据类型 | [笔记](./11_mysql/01_data_types/03_xml_json_types.md), [知乎](https://zhuanlan.zhihu.com/p/2025713525847258481) | 2026-04-09 |
 | 14 | SQL 系列 (三) "集合" 视角下的 SQL 语言 | [笔记](./11_mysql/02_sql_language/01_data_query_language.md), [知乎](https://zhuanlan.zhihu.com/p/2042418652683788381) | 2026-05-26 |
 | 15 | C/C++ 开发(一) C语言内存模型 | [笔记](./14_CCPP/notes/01_memory_model.md), [知乎](https://zhuanlan.zhihu.com/p/2092729092831450356) | 2026-10-11 |
+| 16 | "微线概" 杂谈 (一) 二项式定理 与 二项分布 简介 | [笔记](./15_clp_math/01_binomial_dist.md), [知乎](https://zhuanlan.zhihu.com/p/2109403974961058732) | 2026-12-01 |
